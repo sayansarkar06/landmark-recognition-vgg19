@@ -1,0 +1,13 @@
+# Datasets & Large Weights
+*.csv
+*.zip
+*.h5
+*.hdf5
+data/
+
+# Jupyter & Python Cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+venv/
